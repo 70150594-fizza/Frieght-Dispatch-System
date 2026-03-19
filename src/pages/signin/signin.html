@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In | Freight Dispatch</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.css" rel="stylesheet" />
+</head>
+<body class="bg-gray-50">
+
+    <nav class="bg-white border-b border-gray-200 fixed w-full z-20 top-0 start-0">
+      <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4 text-blue-700 font-bold">
+        <a href="../../../index.html" class="text-2xl">Freight Dispatch</a>
+        <a href="../../../index.html" class="text-gray-600 hover:text-blue-700 font-medium">← Back to Home</a>
+      </div>
+    </nav>
+
+    <section class="pt-32 pb-12">
+        <div class="flex flex-col items-center justify-center px-6 mx-auto">
+            <div class="w-full bg-white rounded-2xl shadow-xl border border-gray-100 sm:max-w-md p-8">
+                <h1 class="text-2xl font-bold text-gray-900 text-center mb-6">Welcome Back</h1>
+                
+                <form id="loginForm" class="space-y-4">
+                    <div>
+                        <label class="block mb-2 text-sm font-medium text-gray-900">Email Address</label>
+                        <input type="email" id="email" class="bg-gray-50 border border-gray-300 text-sm rounded-lg focus:ring-blue-600 focus:border-blue-600 block w-full p-2.5" placeholder="fiza@gmail.com" required>
+                    </div>
+                    <div>
+                        <label class="block mb-2 text-sm font-medium text-gray-900">Password</label>
+                        <input type="password" id="pass" placeholder="••••••••" class="bg-gray-50 border border-gray-300 text-sm rounded-lg focus:ring-blue-600 focus:border-blue-600 block w-full p-2.5" required>
+                    </div>
+                    
+                    <button type="submit" class="w-full text-white bg-blue-700 hover:bg-blue-800 font-bold rounded-lg text-sm px-5 py-2.5 transition">Login</button>
+                    
+                    <p class="text-sm font-light text-gray-500 text-center mt-4">
+                        Don't have an account yet? <a href="../signup/signup.html" class="font-medium text-blue-600 hover:underline">Sign up</a>
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.getElementById('loginForm').onsubmit = function(e) {
+            e.preventDefault();
+            const email = document.getElementById('email').value;
+            const pass = document.getElementById('pass').value;
+
+            if(email === "fiza@gmail.com" && pass === "123") {
+                alert("✅ Login Success! Redirecting to Home...");
+                window.location.href = "../../../index.html";
+            } else {
+                alert("❌ Error: Invalid Credentials. Use fiza@gmail.com / 123");
+            }
+        };
+    </script>
+</body>
+</html>
